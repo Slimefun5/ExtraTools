@@ -25,6 +25,11 @@ public class ExtraTools extends JavaPlugin implements SlimefunAddon {
 
     @Override
     public void onEnable() {
+        if (!RequiredSlimefun.isPresent()) {
+            RequiredSlimefun.disable(this);
+            return;
+        }
+
         instance = this;
         if (addonMetricsEnabled()) {
             new Metrics(this, BSTATS_ID);
