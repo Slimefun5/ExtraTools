@@ -2,5 +2,6 @@
   "format": 4,
   "name": "ExtraTools",
   "importName": "extra-tools",
+  "id": "git:9e835ab0321420495f2304b7e66c6a754f76878d",
   "description": "A Slimefun addon to implement useful tools"
 }
