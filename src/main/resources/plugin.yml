@@ -2,7 +2,7 @@ name: ExtraTools
 version: ${version}
 author: Sfiguz7
 description: A Slimefun addon that adds useful tools and machines.
-website: https://github.com/Slimefun5/ExtraTools
+website: https://slimefun.net
 
 main: me.sfiguz7.extratools.ExtraTools
 depend: [Slimefun]
